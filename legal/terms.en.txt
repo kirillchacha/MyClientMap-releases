@@ -1,0 +1,73 @@
+﻿MyClientMap – Licence and Terms of Use
+Last updated: 11 December 2026
+
+By installing or using MyClientMap (Windows and Android, including updates – the «Program») you accept these terms. If you do not agree, please do not install or use the Program. The German version is authoritative; the other language versions are translations.
+
+Provider: Kyrylo Chacharskyi, Grundgasse 7, 9500 Wil SG, Switzerland, kirillchacha2000@gmail.com («we»).
+
+
+1. What the Program does
+
+The Program helps you find businesses (through publicly available maps, directories and websites), manage information about them and prepare messages or calls. It does not send messages itself: you trigger every message and every call.
+
+
+2. Licence
+
+2.1 The Program is licensed, not sold. You receive a simple, non-transferable right to use it for your own work on your own devices (PC and phone).
+2.2 Tiers: trial (3 days, all features), «Basic» (limited number of searches per day), «Pro» (unlimited) and gift keys. Scope and term are stated at purchase and in the Program (Help → Licence). Without a valid key the client database stays usable; search, projects, messages and research are locked.
+2.3 A key is for one person. Passing on, selling or publishing keys is not allowed.
+2.4 You may also not: bypass or alter the licence check; sell, rent or offer the Program as a service to others; decompile it except where the law expressly allows (e.g. Art. 21 Swiss Copyright Act for interoperability).
+2.5 All rights in the Program remain with us. Third-party components are under their own licences (file third-party-notices.txt).
+
+
+3. Price, payment, term
+
+3.1 The price and term agreed at purchase apply. A key does not renew automatically.
+3.2 After payment you receive the key by email or message. It is valid until the date stated in it.
+3.3 Consumers in the EU have a statutory 14-day right of withdrawal. If you ask us to deliver the key immediately, you agree to delivery before the period ends and acknowledge that your right of withdrawal ends on delivery (Art. 16(m) Directive 2011/83/EU).
+3.4 The trial and gift keys are free of charge.
+
+
+4. Updates
+
+Updates are optional; the Program tells you about new versions. We may change, add or discontinue features, in particular when third-party services (for example Google Maps) change. There is no entitlement to particular features or data sources.
+
+
+5. Your obligations
+
+5.1 You use the Program on your own responsibility and comply with the law that applies to you, in particular:
+a) Data protection (Swiss FADP, EU GDPR and others): you are responsible for the information about businesses and people that you find, store and contact with the Program. You tell them where their details came from (the Program adds such a note to first messages), respect objections immediately and keep data no longer than needed.
+b) Marketing and unfair competition: bulk advertising without consent is prohibited in Switzerland (Art. 3(1)(o) UCA); directory entries marked with an asterisk («no advertising») must not be contacted (lit. u). In Germany, Austria, Russia, Ukraine and other countries, marketing emails and messages need prior consent even when sent to businesses. The Program warns you; the decision is yours.
+c) Third-party terms: the Program accesses publicly available pages and services on your instruction (Google Maps, OpenStreetMap, websites, Instagram if you turn it on, custom sources). Whether and how you may use them is governed by their terms, which you are responsible for following. OpenStreetMap data is licensed under the ODbL (© OpenStreetMap contributors).
+5.2 Any use for spam, harassment, fraud, phishing or other unlawful purposes is prohibited.
+5.3 You indemnify us against third-party claims arising from your unlawful use, to the extent you are responsible for it.
+
+
+6. Warranty
+
+The Program is provided as is. We try to keep it free of errors but do not guarantee that it runs without interruption or errors, that third-party services remain available, or that information found is correct, complete and up to date. Check important information yourself. Mandatory consumer rights remain unaffected.
+
+
+7. Liability
+
+7.1 We are liable without limitation for intent and gross negligence, for personal injury and under product liability law.
+7.2 Otherwise, liability is excluded to the extent permitted by law, in particular for data loss, lost profit, consequential damage and damage resulting from use contrary to section 5. Back up your data regularly.
+7.3 Where liability cannot be excluded, it is limited to the amount you paid us for the licence in the last 12 months.
+
+
+8. Sanctions
+
+Licences are not sold to persons or companies subject to Swiss, EU or UN sanctions, nor to legal entities in Russia or Belarus where Swiss sanctions ordinances prohibit it. By buying, you confirm that none of this applies.
+
+
+9. End of the licence
+
+The licence ends when the key expires. In case of a serious breach of these terms (for example sharing the key, bypassing the licence check, spam) we may block the key; amounts already paid are then not refunded unless the law requires otherwise. Sections 5–7 and 10 survive.
+
+
+10. Final provisions
+
+10.1 Swiss law applies, excluding the UN Convention on Contracts for the International Sale of Goods (CISG). Place of jurisdiction is Wil SG, Switzerland. Mandatory places of jurisdiction and consumer protection rules (in particular of the country of residence) remain reserved.
+10.2 If a provision is invalid, the others remain valid.
+10.3 We may change these terms for future versions and keys; the current version comes with the Program (Help → Terms of use).
+10.4 How we handle personal data is described in the Privacy Policy.

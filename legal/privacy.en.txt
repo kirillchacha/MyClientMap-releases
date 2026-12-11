@@ -1,0 +1,97 @@
+﻿MyClientMap – Privacy Policy
+Last updated: 11 December 2026
+
+This policy covers the MyClientMap program for Windows and Android, its updates and the purchase of licence keys. It follows the Swiss Federal Act on Data Protection (FADP) and, where it applies, the EU General Data Protection Regulation (GDPR). The German version is authoritative; the other language versions are translations.
+
+
+1. Controller
+
+Kyrylo Chacharskyi
+Grundgasse 7, 9500 Wil SG
+Switzerland
+Email: kirillchacha2000@gmail.com
+
+For any privacy question or to exercise your rights, an email to this address is enough.
+
+
+2. In short
+
+- MyClientMap runs on your device. Your database, searches, messages, mailbox and settings stay with you. We receive none of it.
+- There is no account, no advertising, no analytics or tracking services, and nothing is sent to us in the background.
+- The program connects to internet services only when you use a feature that needs them (for example a search). Section 4 lists them.
+- We receive personal data only when you write to us, buy a licence key or send us an error log (section 5).
+
+
+3. Data on your device
+
+The program stores locally (on the PC in the program folder or in Documents\MyClientMap; on the phone in the app's storage):
+- the places you found or added (name, address, phone, email, website, ratings and your notes, status, callback dates), projects, deals, expenses, sent messages and replies, and the do-not-contact list;
+- your settings, templates and your own details for messages and documents (name, offer, prices, bank details for invoices);
+- if you set up «Inbox»: your mailbox address and server; the password is stored encrypted (on the PC by Windows for your user account, on the phone in Android's secure storage);
+- the licence key and the start of the trial (file license.dat; on the PC also in the registry);
+- an error log (errors.log) with technical details about errors.
+
+Sync between PC and phone runs directly over your local network with a one-time code; no server is involved.
+
+Deleting: you can delete single places or the whole database in the program (File → Clear database; File → Delete old places with no contact). Uninstalling the program and deleting its data folder removes everything. Backup copies (*.bak) are in the same folder.
+
+
+4. Connections to third-party services
+
+When you use a feature, the program contacts third-party services from your device. They receive your IP address, technical request details and the content of the request (for example a niche and a city). The respective providers are responsible for that processing and their own privacy policies apply. We receive nothing from it.
+
+- Google (Google Maps search, websites, map links; Google PageSpeed only with your own key) – Google LLC, USA / Google Ireland Ltd.
+- Serper (google.serper.dev, only with your own key).
+- OpenStreetMap: Nominatim (place search) and public Overpass servers (overpass-api.de, overpass.osm.ch, overpass.kumi.systems, overpass.private.coffee, ovp.dresel.systems). The program identifies itself there by name and version.
+- Websites of the places found and of their competitors (research, website check, screenshots; on the PC with Microsoft Edge running without a window).
+- Instagram – only if you turn this check on in the settings (off by default).
+- Your email provider – only if you set up «Inbox» (read-only access over IMAP).
+- Your network's DNS server – checking whether an email domain has a mail server.
+- Services you add yourself as custom sources.
+- GitHub (GitHub Inc., USA) – update check and downloading new versions.
+- unpkg.com – loads the Leaflet map library when you open a map in the browser; map tiles come from OpenStreetMap.
+- WhatsApp, Telegram, Viber, your email app, the phone – only when you open a message or a call yourself. You always do the sending.
+- On the phone: text recognition (business cards) and the QR code scanner from Google ML Kit run on the device; Google Play services may send anonymous usage and diagnostic data to Google. The camera is used only for these features; location only for the route and for places near you, and it stays on the device.
+
+Some of these providers are in the USA or other countries. The connection is made directly between your device and the provider because you use the feature.
+
+
+5. Data we receive ourselves
+
+a) Buying a licence key and support
+When you buy a key or write to us, we process your name, email address, your message, payment details (amount, date, payment method) and the key issued (tier, term, name in the key).
+Purpose: performing the contract, issuing the key, answering questions, accounting.
+Legal basis (GDPR): contract (Art. 6(1)(b)) and legal obligation (Art. 6(1)(c)).
+Retention: accounting records 10 years (Art. 958f Swiss Code of Obligations), other correspondence up to 2 years after the last contact.
+Payments go through your bank or the payment service you choose; it processes the data under its own privacy policy.
+
+The key is checked offline. The program reports neither activation nor use to us.
+
+b) Error log
+The error log stays on your device. We receive its content only if you send it yourself (for example «Send error log» on the phone). It contains technical details and may contain individual place names or addresses. We use it only to fix bugs and delete it no later than 12 months after receipt.
+Legal basis (GDPR): legitimate interest in a working program (Art. 6(1)(f)).
+
+c) Downloads and updates
+Downloads and the update check go through GitHub. GitHub receives your IP address and technical details; we only see the total number of downloads. GitHub (Microsoft) is certified under the Swiss-U.S. Data Privacy Framework, which Switzerland has recognised as adequate since 15 September 2024.
+
+We do not sell data and disclose it only when the law requires it.
+
+
+6. Contact data you collect with the program
+
+You are responsible (as controller under the FADP and GDPR) for the places and people whose details you find, store and contact with the program. The program helps: it adds a note to first messages on where the contact came from and how to opt out, recognises opt-outs, keeps a do-not-contact list, warns about countries where marketing emails without consent are banned, and offers to delete old places with no contact. See the Terms of Use, section 5.
+
+
+7. Your rights
+
+You may request access to your data, its correction or deletion, a copy in a common format, and you may object to processing (Art. 25–32 FADP; Art. 15–21 GDPR). Write to the address in section 1. You may complain to a supervisory authority: in Switzerland the Federal Data Protection and Information Commissioner (FDPIC, www.edoeb.admin.ch), in the EU the authority where you live.
+
+
+8. Security
+
+Your data is on your device. Protect it with a password or screen lock and keep backups. The program stores the mailbox password encrypted; licence keys are digitally signed.
+
+
+9. Changes
+
+We update this policy when the program or the law changes. The current version comes with the program (Help → Privacy) and is on the download page.

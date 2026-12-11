@@ -1,0 +1,73 @@
+﻿MyClientMap – Lizenz- und Nutzungsbedingungen
+Stand: 11. Dezember 2026
+
+Mit der Installation oder Nutzung von MyClientMap (Windows und Android, samt Updates – «Programm») akzeptieren Sie diese Bedingungen. Wenn Sie nicht einverstanden sind, installieren und nutzen Sie das Programm bitte nicht. Massgebend ist die deutsche Fassung; die anderen Sprachfassungen sind Übersetzungen.
+
+Anbieter: Kyrylo Chacharskyi, Grundgasse 7, 9500 Wil SG, Schweiz, kirillchacha2000@gmail.com («wir»).
+
+
+1. Was das Programm tut
+
+Das Programm hilft, Betriebe zu finden (über öffentlich zugängliche Karten, Verzeichnisse und Websites), Angaben zu ihnen zu verwalten und Nachrichten oder Anrufe vorzubereiten. Es sendet selbst keine Nachrichten: Jede Nachricht und jeden Anruf lösen Sie selbst aus.
+
+
+2. Lizenz
+
+2.1 Das Programm wird lizenziert, nicht verkauft. Sie erhalten ein einfaches, nicht übertragbares Recht, das Programm für Ihre eigene Tätigkeit auf Ihren eigenen Geräten (PC und Handy) zu nutzen.
+2.2 Stufen: Testphase (3 Tage, alle Funktionen), «Basic» (begrenzte Zahl von Suchen pro Tag), «Pro» (ohne Begrenzung) und geschenkte Schlüssel. Umfang und Laufzeit stehen beim Kauf bzw. im Programm (Hilfe → Lizenz). Ohne gültigen Schlüssel bleibt die Kundendatenbank nutzbar, Suche, Projekte, Nachrichten und Recherche sind gesperrt.
+2.3 Ein Schlüssel gilt für eine Person. Weitergabe, Verkauf oder Veröffentlichung von Schlüsseln ist nicht erlaubt.
+2.4 Nicht erlaubt ist auch: die Lizenzprüfung zu umgehen oder zu verändern, das Programm zu verkaufen, zu vermieten oder als Dienst für Dritte anzubieten, und es zu dekompilieren, soweit das Gesetz es nicht ausdrücklich erlaubt (z. B. Art. 21 URG für die Interoperabilität).
+2.5 Alle Rechte am Programm bleiben bei uns. Bestandteile Dritter stehen unter ihren eigenen Lizenzen (Datei third-party-notices.txt).
+
+
+3. Preis, Zahlung, Laufzeit
+
+3.1 Es gelten der Preis und die Laufzeit, die beim Kauf vereinbart werden. Ein Schlüssel verlängert sich nicht automatisch.
+3.2 Nach Zahlung erhalten Sie den Schlüssel per E-Mail oder Nachricht. Er gilt bis zum darin angegebenen Datum.
+3.3 Verbraucherinnen und Verbraucher in der EU haben ein gesetzliches Widerrufsrecht von 14 Tagen. Wenn Sie verlangen, dass wir den Schlüssel sofort liefern, stimmen Sie zu, dass wir vor Ablauf der Frist liefern, und nehmen zur Kenntnis, dass Ihr Widerrufsrecht mit der Lieferung erlischt (Art. 16 lit. m Richtlinie 2011/83/EU).
+3.4 Für die Testphase und für geschenkte Schlüssel zahlen Sie nichts.
+
+
+4. Updates
+
+Updates sind freiwillig; das Programm weist auf neue Versionen hin. Wir dürfen Funktionen ändern, ergänzen oder einstellen, insbesondere wenn Dienste Dritter (zum Beispiel Google Maps) sich ändern. Ein Anspruch auf bestimmte Funktionen oder Datenquellen besteht nicht.
+
+
+5. Ihre Pflichten bei der Nutzung
+
+5.1 Sie nutzen das Programm in eigener Verantwortung und halten das für Sie geltende Recht ein, insbesondere:
+a) Datenschutz (Schweizer DSG, EU-DSGVO und weitere): Für die Angaben zu Betrieben und Personen, die Sie mit dem Programm finden, speichern und anschreiben, sind Sie verantwortlich. Sie informieren die Betroffenen, woher ihre Angaben stammen (das Programm fügt ersten Nachrichten einen solchen Hinweis bei), beachten Widersprüche sofort und speichern Angaben nicht länger als nötig.
+b) Werbung und unlauterer Wettbewerb: Massenwerbung ohne Einwilligung ist in der Schweiz verboten (Art. 3 Abs. 1 lit. o UWG); Einträge mit Stern im Telefonbuch («keine Werbung») dürfen nicht kontaktiert werden (lit. u). In Deutschland, Österreich, Russland, der Ukraine und weiteren Ländern sind Werbe-E-Mails und -Nachrichten auch an Firmen ohne vorherige Einwilligung verboten. Das Programm warnt dabei, die Entscheidung liegt bei Ihnen.
+c) Nutzungsbedingungen Dritter: Das Programm ruft öffentlich zugängliche Seiten und Dienste auf Ihre Anweisung auf (Google Maps, OpenStreetMap, Websites, auf Wunsch Instagram, eigene Quellen). Ob und wie Sie diese nutzen dürfen, richtet sich nach deren Bedingungen, für deren Einhaltung Sie verantwortlich sind. Daten aus OpenStreetMap stehen unter der Lizenz ODbL (© OpenStreetMap-Mitwirkende).
+5.2 Verboten ist jede Nutzung für Spam, Belästigung, Betrug, Phishing oder andere rechtswidrige Zwecke.
+5.3 Sie stellen uns von Ansprüchen Dritter frei, die aus Ihrer rechtswidrigen Nutzung entstehen, soweit Sie diese zu vertreten haben.
+
+
+6. Gewährleistung
+
+Das Programm wird so geliefert, wie es ist. Wir bemühen uns um ein fehlerfreies Programm, garantieren aber nicht, dass es ohne Unterbruch oder Fehler läuft, dass Dienste Dritter verfügbar bleiben oder dass gefundene Angaben richtig, vollständig und aktuell sind. Prüfen Sie wichtige Angaben selbst. Zwingende Rechte von Verbraucherinnen und Verbrauchern bleiben unberührt.
+
+
+7. Haftung
+
+7.1 Wir haften unbeschränkt für Absicht und grobe Fahrlässigkeit sowie für Personenschäden und nach dem Produktehaftpflichtgesetz.
+7.2 Im Übrigen ist die Haftung, soweit gesetzlich zulässig, ausgeschlossen, insbesondere für Datenverlust, entgangenen Gewinn, Folgeschäden sowie für Schäden aus Ihrer Nutzung entgegen Abschnitt 5. Sichern Sie Ihre Daten regelmässig.
+7.3 Soweit die Haftung nicht ausgeschlossen werden kann, ist sie auf den Betrag begrenzt, den Sie uns in den letzten 12 Monaten für die Lizenz bezahlt haben.
+
+
+8. Sanktionen
+
+Lizenzen werden nicht an Personen und Unternehmen verkauft, die Schweizer, EU- oder UN-Sanktionen unterliegen, und nicht an juristische Personen in Russland oder Belarus, soweit die Schweizer Sanktionsverordnungen dies untersagen. Mit dem Kauf bestätigen Sie, dass kein solcher Fall vorliegt.
+
+
+9. Ende der Lizenz
+
+Die Lizenz endet mit Ablauf des Schlüssels. Bei schwerem Verstoss gegen diese Bedingungen (zum Beispiel Weitergabe des Schlüssels, Umgehung der Lizenzprüfung, Spam) dürfen wir den Schlüssel sperren; bereits bezahlte Beträge werden in diesem Fall nicht zurückerstattet, soweit das Gesetz nichts anderes vorschreibt. Abschnitte 5–7 und 10 gelten weiter.
+
+
+10. Schlussbestimmungen
+
+10.1 Es gilt Schweizer Recht unter Ausschluss des UN-Kaufrechts (CISG). Gerichtsstand ist Wil SG, Schweiz. Zwingende Gerichtsstände und Schutzvorschriften für Verbraucherinnen und Verbraucher (insbesondere des Wohnsitzstaats) bleiben vorbehalten.
+10.2 Ist eine Bestimmung unwirksam, bleiben die übrigen gültig.
+10.3 Wir dürfen diese Bedingungen für künftige Versionen und Schlüssel ändern; die jeweils geltende Fassung liegt dem Programm bei (Hilfe → Nutzungsbedingungen).
+10.4 Wie wir mit Personendaten umgehen, steht in der Datenschutzerklärung.

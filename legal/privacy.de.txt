@@ -1,0 +1,97 @@
+﻿MyClientMap – Datenschutzerklärung
+Stand: 11. Dezember 2026
+
+Diese Erklärung gilt für das Programm MyClientMap für Windows und Android, für Updates und für den Kauf von Lizenzschlüsseln. Sie richtet sich nach dem Schweizer Datenschutzgesetz (DSG) und, soweit anwendbar, nach der Datenschutz-Grundverordnung der EU (DSGVO). Massgebend ist die deutsche Fassung; die anderen Sprachfassungen sind Übersetzungen.
+
+
+1. Verantwortlicher
+
+Kyrylo Chacharskyi
+Grundgasse 7, 9500 Wil SG
+Schweiz
+E-Mail: kirillchacha2000@gmail.com
+
+Für alle Fragen zum Datenschutz und zur Ausübung Ihrer Rechte genügt eine E-Mail an diese Adresse.
+
+
+2. Kurz gesagt
+
+- MyClientMap läuft auf Ihrem Gerät. Ihre Datenbank, Suchen, Nachrichten, Ihr Postfach und Ihre Einstellungen bleiben bei Ihnen. Wir erhalten davon nichts.
+- Es gibt kein Konto, keine Werbung, keine Analyse- oder Tracking-Dienste und keine Weitergabe von Daten an uns im Hintergrund.
+- Das Programm verbindet sich nur dann mit Diensten im Internet, wenn Sie eine Funktion nutzen, die das braucht (zum Beispiel eine Suche). Welche das sind, steht in Abschnitt 4.
+- Personendaten erhalten wir nur, wenn Sie uns selbst schreiben, einen Lizenzschlüssel kaufen oder uns ein Fehlerprotokoll schicken (Abschnitt 5).
+
+
+3. Daten auf Ihrem Gerät
+
+Das Programm speichert lokal (auf dem PC im Programmordner oder unter Dokumente\MyClientMap, auf dem Handy im Speicher der App):
+- die Orte, die Sie gefunden oder erfasst haben (Name, Adresse, Telefon, E-Mail, Website, Bewertungen und Ihre Notizen, Status, Rückrufdaten), Projekte, Aufträge, Ausgaben, gesendete Nachrichten und Antworten, die Sperrliste (wer keine Nachrichten wünscht);
+- Ihre Einstellungen, Vorlagen und Ihre eigenen Angaben für Nachrichten und Dokumente (Name, Angebot, Preise, Bankverbindung für Rechnungen);
+- falls Sie die Funktion «Eingang» einrichten: Adresse und Server Ihres Postfachs; das Passwort wird verschlüsselt gespeichert (auf dem PC mit Windows für Ihr Benutzerkonto, auf dem Handy im geschützten Speicher von Android);
+- den Lizenzschlüssel und den Beginn der Testphase (Datei license.dat, auf dem PC zusätzlich in der Registry);
+- ein Fehlerprotokoll (errors.log) mit technischen Angaben zu Fehlern.
+
+Synchronisation zwischen PC und Handy läuft direkt in Ihrem lokalen Netz und mit einem einmaligen Code; die Daten gehen über keinen Server.
+
+Löschen: Sie können einzelne Orte oder die ganze Datenbank im Programm löschen (Datei → Datenbank leeren; Datei → Alte Orte ohne Kontakt löschen). Wenn Sie das Programm deinstallieren und den Datenordner löschen, sind alle Daten entfernt. Sicherungskopien (*.bak) liegen im selben Ordner.
+
+
+4. Verbindungen zu Diensten Dritter
+
+Wenn Sie eine Funktion nutzen, ruft das Programm von Ihrem Gerät aus Dienste Dritter auf. Diese erhalten dabei Ihre IP-Adresse, technische Angaben zur Anfrage und den Inhalt der Anfrage (zum Beispiel Branche und Stadt). Für diese Verarbeitung sind die jeweiligen Anbieter verantwortlich; es gelten ihre Datenschutzerklärungen. Wir erhalten davon nichts.
+
+- Google (Google Maps-Suche, Websites, Kartenlinks; Google PageSpeed nur mit Ihrem eigenen Schlüssel) – Google LLC, USA / Google Ireland Ltd.
+- Serper (google.serper.dev, nur mit Ihrem eigenen Schlüssel).
+- OpenStreetMap: Nominatim (Ortssuche) und öffentliche Overpass-Server (overpass-api.de, overpass.osm.ch, overpass.kumi.systems, overpass.private.coffee, ovp.dresel.systems). Das Programm meldet sich dort mit seinem Namen und seiner Version.
+- Websites der gefundenen Orte und ihrer Mitbewerber (Recherche, Website-Prüfung, Screenshots; auf dem PC mit Microsoft Edge ohne Fenster).
+- Instagram – nur wenn Sie diese Prüfung in den Einstellungen selbst einschalten (standardmässig aus).
+- Ihr E-Mail-Anbieter – nur wenn Sie den «Eingang» einrichten (Lesen per IMAP).
+- Der DNS-Server Ihres Netzes – Prüfung, ob eine E-Mail-Domain einen Mailserver hat.
+- Dienste, die Sie selbst als «eigene Quellen» hinzufügen.
+- GitHub (GitHub Inc., USA) – Prüfung auf Updates und Download neuer Versionen.
+- unpkg.com – lädt die Kartenbibliothek Leaflet, wenn Sie eine Karte im Browser öffnen; die Kartenkacheln kommen von OpenStreetMap.
+- WhatsApp, Telegram, Viber, Ihr E-Mail-Programm, Telefon – nur wenn Sie selbst eine Nachricht oder einen Anruf öffnen. Senden tun Sie immer selbst.
+- Auf dem Handy: Texterkennung (Visitenkarten) und QR-Code-Scanner von Google ML Kit laufen auf dem Gerät; die Google Play-Dienste können dabei anonyme Nutzungs- und Diagnosedaten an Google senden. Die Kamera wird nur für diese Funktionen genutzt, der Standort nur für die Route und für Orte in Ihrer Nähe; er bleibt auf dem Gerät.
+
+Einige dieser Anbieter sitzen in den USA oder in anderen Ländern. Die Verbindung entsteht direkt zwischen Ihrem Gerät und dem Anbieter, weil Sie die Funktion nutzen.
+
+
+5. Daten, die wir selbst erhalten
+
+a) Kauf eines Lizenzschlüssels und Support
+Wenn Sie einen Schlüssel kaufen oder uns schreiben, bearbeiten wir Ihren Namen, Ihre E-Mail-Adresse, Ihre Nachricht, die Zahlungsangaben (Betrag, Datum, Zahlungsweg) und den ausgestellten Schlüssel (Stufe, Laufzeit, Name im Schlüssel).
+Zweck: Vertrag erfüllen, Schlüssel ausstellen, Fragen beantworten, Buchhaltung.
+Rechtsgrundlage (DSGVO): Vertrag (Art. 6 Abs. 1 lit. b) und gesetzliche Pflicht (lit. c).
+Aufbewahrung: Buchhaltungsbelege 10 Jahre (Art. 958f OR), übrige Korrespondenz bis zu 2 Jahre nach dem letzten Kontakt.
+Zahlungen laufen über Ihre Bank oder den gewählten Zahlungsdienst; dieser bearbeitet die Daten nach seiner eigenen Datenschutzerklärung.
+
+Der Schlüssel wird offline geprüft. Das Programm meldet weder die Aktivierung noch die Nutzung an uns.
+
+b) Fehlerprotokoll
+Das Fehlerprotokoll bleibt auf Ihrem Gerät. Nur wenn Sie es selbst senden (zum Beispiel «Fehlerprotokoll senden» auf dem Handy), erhalten wir seinen Inhalt. Es enthält technische Angaben und kann einzelne Ortsnamen oder Adressen enthalten. Wir nutzen es nur, um Fehler zu beheben, und löschen es spätestens 12 Monate nach Erhalt.
+Rechtsgrundlage (DSGVO): berechtigtes Interesse (Art. 6 Abs. 1 lit. f) an einem funktionierenden Programm.
+
+c) Downloads und Updates
+Downloads und die Update-Prüfung laufen über GitHub. GitHub erhält dabei Ihre IP-Adresse und technische Angaben; wir erhalten nur die Gesamtzahl der Downloads. GitHub (Microsoft) ist unter dem Swiss-U.S. Data Privacy Framework zertifiziert, das die Schweiz seit dem 15. September 2024 als angemessen anerkennt.
+
+Wir verkaufen keine Daten und geben sie nur weiter, wenn das Gesetz es verlangt.
+
+
+6. Kontaktdaten, die Sie mit dem Programm sammeln
+
+Für die Orte und Personen, deren Angaben Sie mit dem Programm finden, speichern und anschreiben, sind Sie selbst verantwortlich (Verantwortlicher im Sinne von DSG und DSGVO). Das Programm hilft dabei: Es fügt ersten Nachrichten einen Hinweis bei, woher der Kontakt stammt und wie man ablehnt, erkennt Abmeldungen, führt eine Sperrliste, warnt vor Ländern, in denen Werbe-E-Mails ohne Einwilligung verboten sind, und bietet an, alte Orte ohne Kontakt zu löschen. Mehr dazu in den Nutzungsbedingungen, Abschnitt 5.
+
+
+7. Ihre Rechte
+
+Sie können Auskunft über Ihre Daten verlangen, ihre Berichtigung oder Löschung, die Herausgabe in einem gängigen Format, und Sie können der Bearbeitung widersprechen (Art. 25–32 DSG; Art. 15–21 DSGVO). Schreiben Sie dazu an die Adresse in Abschnitt 1. Sie können sich bei der Aufsichtsbehörde beschweren: in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB, www.edoeb.admin.ch), in der EU bei der Behörde Ihres Wohnsitzes.
+
+
+8. Sicherheit
+
+Ihre Daten liegen auf Ihrem Gerät. Schützen Sie es mit einem Passwort oder einer Bildschirmsperre und machen Sie Sicherungskopien. Das Postfach-Passwort speichert das Programm verschlüsselt, Lizenzschlüssel sind digital signiert.
+
+
+9. Änderungen
+
+Wir passen diese Erklärung an, wenn sich das Programm oder das Recht ändert. Die aktuelle Fassung liegt dem Programm bei (Hilfe → Datenschutz) und steht auf der Download-Seite.
